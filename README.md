@@ -2,22 +2,6 @@ Sensor-Reactive UAV Search and Rescue via Deep Reinforcement Learning
 
 Official implementation of the probability map generation and evaluation framework for autonomous UAV-based search and rescue under partial observability.
 
-Repository Structure
-Sensor-Reactive-UAV-Search-DRL/
-│
-├── Probability_Maps_Generation/
-│   └── prob_map_generation.py
-│
-├── Models/
-│   ├── ppo_model.zip
-│   ├── dqn_model.zip
-│   └── drqn_model.zip
-│
-└── Testing/
-    ├── test_num_targets.py
-    └── test_coverage_density.py
-Probability Map Generation
-
 Run:
 
 python Probability_Maps_Generation/prob_map_generation.py
